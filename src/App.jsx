@@ -50,7 +50,7 @@ function App() {
             sx={{ flexGrow: 1, cursor: 'pointer' }}
             onClick={() => navigate('/')}
           >
-            WordMaster
+            Word Shorts
           </Typography>
 
           {/* Desktop Navigation */}
@@ -80,7 +80,7 @@ function App() {
           flexGrow: 1,
           pt: '64px',
           pb: isMobile ? '56px' : 0,
-          px: 2,
+          // px: 2,
         }}
       >
         <Outlet />

@@ -3,6 +3,7 @@ import { Box, Typography, IconButton } from '@mui/material'
 import {
   Visibility as VisibilityIcon,
   VisibilityOff as VisibilityOffIcon,
+  MenuBook as DictionaryIcon,
 } from '@mui/icons-material'
 
 function ShortCard({ short, word, isActive }) {
@@ -99,10 +100,26 @@ function ShortCard({ short, word, isActive }) {
         >
           {showInfo ? <VisibilityIcon /> : <VisibilityOffIcon />}
         </IconButton>
+
+        <IconButton
+          component="a"
+          href={`https://en.dict.naver.com/#/search?query=${word?.word}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          sx={{
+            backgroundColor: 'rgba(255,255,255,0.2)',
+            color: 'white',
+            '&:hover': {
+              backgroundColor: 'rgba(255,255,255,0.3)',
+            },
+          }}
+        >
+          <DictionaryIcon />
+        </IconButton>
       </Box>
 
       {/* Bottom Title */}
-      <Box
+      {/* <Box
         sx={{
           position: 'absolute',
           bottom: 16,
@@ -114,7 +131,7 @@ function ShortCard({ short, word, isActive }) {
         <Typography variant="caption" sx={{ opacity: 0.8 }}>
           {short.title}
         </Typography>
-      </Box>
+      </Box> */}
     </Box>
   )
 }
