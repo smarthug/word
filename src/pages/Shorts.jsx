@@ -17,6 +17,7 @@ import words from '../data/words'
 function Shorts() {
   const [currentWordIndex, setCurrentWordIndex] = useState(0)
   const [activeShortIndex, setActiveShortIndex] = useState(0)
+  const [showInfo, setShowInfo] = useState(true)
   const containerRef = useRef(null)
 
   // Get words that have shorts
@@ -163,6 +164,8 @@ function Shorts() {
               short={short}
               word={getWordById(short.wordId)}
               isActive={index === activeShortIndex}
+              showInfo={showInfo}
+              onToggleInfo={() => setShowInfo(!showInfo)}
             />
           </Box>
         ))}

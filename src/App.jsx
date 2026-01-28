@@ -24,8 +24,8 @@ const navItems = [
   { label: '홈', path: '/', icon: <HomeIcon /> },
   { label: '쇼츠', path: '/shorts', icon: <ShortsIcon /> },
   { label: '단어', path: '/words', icon: <ListIcon /> },
-  { label: '플래시카드', path: '/study/flashcard', icon: <FlashcardIcon /> },
-  { label: '퀴즈', path: '/study/quiz', icon: <QuizIcon /> },
+  // { label: '플래시카드', path: '/study/flashcard', icon: <FlashcardIcon /> },
+  // { label: '퀴즈', path: '/study/quiz', icon: <QuizIcon /> },
 ]
 
 function App() {

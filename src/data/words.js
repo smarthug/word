@@ -6,6 +6,13 @@ const words = [
     pronunciation: "/ˈten.tə.tɪv/",
     example: "We made a tentative plan to meet next week."
   },
+  {
+    id: 2,
+    word: "account for",
+    meaning: "~을 설명하다, ~의 원인이 되다",
+    pronunciation: "/əˈkaʊnt fɔːr/",
+    example: "How do you account for the missing funds?"
+  },
   // {
   //   id: 2,
   //   word: "ubiquitous",

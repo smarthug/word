@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from 'react'
+import { useRef, useEffect } from 'react'
 import { Box, Typography, IconButton } from '@mui/material'
 import {
   Visibility as VisibilityIcon,
@@ -6,8 +6,7 @@ import {
   MenuBook as DictionaryIcon,
 } from '@mui/icons-material'
 
-function ShortCard({ short, word, isActive }) {
-  const [showInfo, setShowInfo] = useState(true)
+function ShortCard({ short, word, isActive, showInfo, onToggleInfo }) {
   const videoRef = useRef(null)
 
   useEffect(() => {
@@ -40,7 +39,6 @@ function ShortCard({ short, word, isActive }) {
           objectFit: 'contain',
         }}
         loop
-        muted
         playsInline
         onClick={(e) => {
           if (e.target.paused) {
@@ -89,7 +87,7 @@ function ShortCard({ short, word, isActive }) {
         }}
       >
         <IconButton
-          onClick={() => setShowInfo(!showInfo)}
+          onClick={onToggleInfo}
           sx={{
             backgroundColor: 'rgba(255,255,255,0.2)',
             color: 'white',
@@ -103,7 +101,7 @@ function ShortCard({ short, word, isActive }) {
 
         <IconButton
           component="a"
-          href={`https://en.dict.naver.com/#/search?query=${word?.word}`}
+          href={`https://en.dict.naver.com/#/search?query=${word?.word?.replace(/_/g, ' ').replace(/ /g, '%20')}`}
           target="_blank"
           rel="noopener noreferrer"
           sx={{
