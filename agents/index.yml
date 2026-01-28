@@ -1,0 +1,45 @@
+name: word-agents
+description: React + Vite 프로젝트를 위한 subagent 모음
+
+agents:
+  - name: component-generator
+    file: ./component-generator.yml
+    description: React 컴포넌트를 생성하고 구조화하는 전문 에이전트
+    use_when: 새로운 컴포넌트를 만들거나 기존 컴포넌트를 리팩토링할 때
+
+  - name: test-runner
+    file: ./test-runner.yml
+    description: 테스트 실행 및 결과 분석을 담당하는 에이전트
+    use_when: 테스트를 작성하거나 실행하고 결과를 분석할 때
+
+  - name: code-reviewer
+    file: ./code-reviewer.yml
+    description: 코드 품질 검토 및 개선 제안을 담당하는 에이전트
+    use_when: 코드 리뷰가 필요하거나 품질 개선이 필요할 때
+
+  - name: style-helper
+    file: ./style-helper.yml
+    description: CSS 스타일링 및 UI 디자인을 담당하는 에이전트
+    use_when: 스타일링 작업이나 반응형 디자인이 필요할 때
+
+  - name: build-validator
+    file: ./build-validator.yml
+    description: 빌드 및 린트 검증을 담당하는 에이전트
+    use_when: 빌드 오류 수정이나 린트 검사가 필요할 때
+
+workflows:
+  - name: new-feature
+    description: 새로운 기능 개발 워크플로우
+    steps:
+      - component-generator  # 컴포넌트 생성
+      - style-helper         # 스타일 적용
+      - test-runner          # 테스트 작성
+      - code-reviewer        # 코드 리뷰
+      - build-validator      # 빌드 검증
+
+  - name: code-quality
+    description: 코드 품질 검사 워크플로우
+    steps:
+      - code-reviewer
+      - build-validator
+      - test-runner
