@@ -1,3 +1,28 @@
+# Word Shorts
+## Problem
+
+Many learners struggle to retain English vocabulary in long-term memory.
+Even with repeated memorization, words are often forgotten quickly because they lack strong associative context.
+
+Research and practical experience show that visual association significantly improves long-term memory retention. However, most vocabulary learning methods rely heavily on text-based repetition and fail to leverage this effect.
+
+## Solution
+
+Word Shorts addresses this problem by generating short, visually meaningful videos for each vocabulary word.
+
+Using ComfyUI, the project creates short-form videos (Shorts) that visually represent the meaning and typical usage of a word.
+By watching a small set of videos (around 10 per learning session) and understanding their context, learners naturally associate the visual scene with the word’s meaning.
+
+This process allows vocabulary to be memorized implicitly and intuitively, rather than through forced repetition.
+
+## Key Idea
+
+* Vocabulary is reinforced through visual storytelling
+
+* Short-form videos enhance long-term memory retention
+
+* Understanding comes first, memorization follows naturally
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
